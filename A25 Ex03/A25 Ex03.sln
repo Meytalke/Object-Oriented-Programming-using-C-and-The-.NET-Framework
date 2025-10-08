@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32929.386
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ex03.GarageLogic", "Ex03.GarageLogic\Ex03.GarageLogic.csproj", "{E860B071-BF26-45CF-808C-C3EF7942A710}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ex03.ConsoleUI", "Ex03.ConsoleUI\Ex03.ConsoleUI.csproj", "{FC565B09-05E9-4964-AD08-40E6E898E4E7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E860B071-BF26-45CF-808C-C3EF7942A710}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E860B071-BF26-45CF-808C-C3EF7942A710}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E860B071-BF26-45CF-808C-C3EF7942A710}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E860B071-BF26-45CF-808C-C3EF7942A710}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FC565B09-05E9-4964-AD08-40E6E898E4E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC565B09-05E9-4964-AD08-40E6E898E4E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC565B09-05E9-4964-AD08-40E6E898E4E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC565B09-05E9-4964-AD08-40E6E898E4E7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FC1C4270-994E-4EF8-8B74-7FB3833DBEC1}
+	EndGlobalSection
+EndGlobal
